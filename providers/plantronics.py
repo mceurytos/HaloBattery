@@ -34,7 +34,7 @@ VID = 0x047F
 
 # 0x02EE is the id HeadsetControl's own class covers; 0x02F7 is the adapter in the
 # #328 report, with the same collections and the same product string.
-PIDS = {0x02EE: "Plantronics headset", 0x02F7: "Plantronics headset"}
+PIDS = {0x02EE: "Plantronics headset", 0x02F7: "Plantronics headset", 0x02E6: "Poly BT700"}
 
 VENDOR_PAGE = 0xFFA2
 VENDOR_USAGE = 0x0003
